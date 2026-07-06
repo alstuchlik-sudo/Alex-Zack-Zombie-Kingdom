@@ -1,0 +1,38 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="PackedScene" path="res://characters/player/player.tscn" id="1_player"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_Hair_Alex"]
+albedo_color = Color(0.55, 0.35, 0.18, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_Hoodie_Alex"]
+albedo_color = Color(0.15, 0.35, 0.85, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_Shorts_Alex"]
+albedo_color = Color(0.75, 0.12, 0.12, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_Shoes_Alex"]
+albedo_color = Color(0.1, 0.2, 0.55, 1)
+
+[node name="Alex" instance=ExtResource("1_player")]
+
+[node name="Hair" parent="Model" index="1"]
+material_override = SubResource("Mat_Hair_Alex")
+
+[node name="Torso" parent="Model" index="2"]
+material_override = SubResource("Mat_Hoodie_Alex")
+
+[node name="LeftArm" parent="Model" index="3"]
+material_override = SubResource("Mat_Hoodie_Alex")
+
+[node name="RightArm" parent="Model" index="4"]
+material_override = SubResource("Mat_Hoodie_Alex")
+
+[node name="Shorts" parent="Model" index="5"]
+material_override = SubResource("Mat_Shorts_Alex")
+
+[node name="LeftShoe" parent="Model" index="8"]
+material_override = SubResource("Mat_Shoes_Alex")
+
+[node name="RightShoe" parent="Model" index="9"]
+material_override = SubResource("Mat_Shoes_Alex")

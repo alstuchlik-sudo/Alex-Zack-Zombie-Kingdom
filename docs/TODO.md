@@ -16,12 +16,15 @@
     ☑ Milestone complete
 
 ☐ Add camera
+☑ Milestone complete
 
 ☐ Add Alex
 
 ☐ Add movement
 
 ☐ Add Zombie
+
+☐ Add Zack
 
 ---
 

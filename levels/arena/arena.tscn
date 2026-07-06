@@ -1,5 +1,7 @@
 [gd_scene load_steps=7 format=3]
 
+[ext_resource type="PackedScene" path="res://characters/alex/alex.tscn" id="1_alex"]
+
 [sub_resource type="PlaneMesh" id="PlaneMesh_1"]
 size = Vector2(20, 20)
 
@@ -14,10 +16,6 @@ sky_material = SubResource("ProceduralSkyMaterial_1")
 [sub_resource type="Environment" id="Environment_1"]
 background_mode = 2
 sky = SubResource("Sky_1")
-
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_1"]
-radius = 0.4
-height = 1.8
 
 [node name="Arena" type="Node3D"]
 
@@ -37,6 +35,8 @@ mesh = SubResource("PlaneMesh_1")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
 shape = SubResource("BoxShape3D_1")
 
-[node name="PlaceholderPlayer" type="MeshInstance3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
-mesh = SubResource("CapsuleMesh_1")
+[node name="Alex" parent="." instance=ExtResource("1_alex")]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.6539, -0.7567, 0, 0.7567, 0.6539, 0, 9, 7)
+current = true
