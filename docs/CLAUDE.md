@@ -218,3 +218,13 @@ Readable > Smart
 Playable > Feature Rich
 
 Finished > Perfect
+
+# Mobile First
+
+The game targets iPhone.
+
+Desktop controls exist only to speed up development.
+
+Every gameplay system should be designed so desktop input can later be replaced by touch controls without changing the gameplay logic.
+
+The Player should never depend directly on keyboard input.
