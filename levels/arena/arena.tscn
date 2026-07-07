@@ -1,12 +1,6 @@
-[gd_scene load_steps=7 format=3]
+[gd_scene format=3 uid="uid://dbayb3xkbqu8i"]
 
 [ext_resource type="PackedScene" path="res://characters/alex/alex.tscn" id="1_alex"]
-
-[sub_resource type="PlaneMesh" id="PlaneMesh_1"]
-size = Vector2(20, 20)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_1"]
-size = Vector3(20, 0.2, 20)
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_1"]
 
@@ -17,26 +11,33 @@ sky_material = SubResource("ProceduralSkyMaterial_1")
 background_mode = 2
 sky = SubResource("Sky_1")
 
-[node name="Arena" type="Node3D"]
+[sub_resource type="PlaneMesh" id="PlaneMesh_1"]
+size = Vector2(20, 20)
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[sub_resource type="BoxShape3D" id="BoxShape3D_1"]
+size = Vector3(20, 0.2, 20)
+
+[node name="Arena" type="Node3D" unique_id=495961183]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=293152993]
 environment = SubResource("Environment_1")
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1671861881]
 transform = Transform3D(0.866025, -0.433013, 0.25, 0, 0.5, 0.866025, -0.5, -0.75, 0.433013, 0, 10, 0)
 shadow_enabled = true
 
-[node name="Floor" type="StaticBody3D" parent="."]
+[node name="Floor" type="StaticBody3D" parent="." unique_id=51157805]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Floor"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Floor" unique_id=654156809]
 mesh = SubResource("PlaneMesh_1")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor" unique_id=219816405]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
 shape = SubResource("BoxShape3D_1")
 
-[node name="Alex" parent="." instance=ExtResource("1_alex")]
+[node name="Alex" parent="." unique_id=589760539 instance=ExtResource("1_alex")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07384658, -0.04494214, -0.0041298866)
 
-[node name="Camera3D" type="Camera3D" parent="."]
+[node name="Camera3D" type="Camera3D" parent="." unique_id=818239366]
 transform = Transform3D(1, 0, 0, 0, 0.6539, -0.7567, 0, 0.7567, 0.6539, 0, 9, 7)
 current = true

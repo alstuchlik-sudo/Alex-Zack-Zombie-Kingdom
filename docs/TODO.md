@@ -2,29 +2,35 @@
 
 ## Current Milestone
 
-☐ Milestone 1- foundation
-☐ Create Game scene
+- Milestone 1- foundation
+  - Create Game scene
 
-    ☐ Add ground
+  ☐ Add ground
 
-    ☐ Add sky
+  ☐ Add sky
 
-    ☐ Add directional light
+  ☐ Add directional light
 
-    ☐ Add placeholder player
+  ☐ Add placeholder player
 
-    ☑ Milestone complete
+  ☑ Milestone complete
 
-☐ Add camera
-☑ Milestone complete
+- Add camera
+  - Milestone complete
+- Add Alex
+  - Milestone complete
 
-☐ Add Alex
+- Add movement
 
-☐ Add movement
+- Fine tune movement feel
 
-☐ Add Zombie
+- Add Zombie
 
-☐ Add Zack
+- Add Zack
+
+- Add character selection
+
+- Better environment (trees, rock, grass, arena walls..)
 
 ---
 
